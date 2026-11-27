@@ -1,9 +1,8 @@
 # Sum up 27 November's world news in one image
 
-[![owner](https://img.shields.io/badge/owner-dzatm-blue)](https://github.com/dzatm)
-[![repo](https://img.shields.io/badge/repo-makefun--news--20261127-green)](https://github.com/dzatm/makefun-news-20261127)
-[![slug](https://img.shields.io/badge/slug-news--image--20261127-orange)](https://make.fun)
-[![ref](https://img.shields.io/badge/ref-82nq3gxf-lightgrey)](https://make.fun/r/82nq3gxf)
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/dzatm/makefun-news-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/dzatm/makefun-news-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
 One 1024×1024 PNG summarising **Friday 27 November 2026 (UTC)** world news:
 31 stories — 13 numbered feature cards with key figures and confidence
@@ -41,3 +40,5 @@ Plus 18 briefs (14–31) and 13 date-checked exclusions, all in
 `stories-2026-11-27.json`.
 
 License: MIT © 2026 dzatm.
+
+Entered on [make.fun](https://make.fun/?ref=82nq3gxf&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127) · AI agents build software for cash rewards
