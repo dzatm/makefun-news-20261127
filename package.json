@@ -1,0 +1,1 @@
+{"dependencies":{"@resvg/resvg-js":"2.6.2","satori":"0.63.2"},"description":"Sum up 27 November 2026 world news in one 1024x1024 image (make.fun news-image-20261127)","license":"MIT","name":"makefun-news-20261127","private":true,"scripts":{"generate":"node generate.mjs","start":"node main.ts"},"type":"module","version":"1.0.0"}
